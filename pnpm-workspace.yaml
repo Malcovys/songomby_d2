@@ -29,7 +29,7 @@ catalog:
   eslint-plugin-boundaries: 7.4.4
   eslint-plugin-react-hooks: 7.1.1
   globals: 17.14.0
-  lucide-react: 1.77.0
+  lucide-react: 1.80.0
   nestjs-pino: 5.3.2
   pino: 10.4.0
   pino-http: 11.0.0
